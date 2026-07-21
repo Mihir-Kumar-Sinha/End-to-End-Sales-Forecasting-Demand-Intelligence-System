@@ -27,3 +27,6 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+
+# Data files
+*.csv
